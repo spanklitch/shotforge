@@ -1,0 +1,9 @@
+{
+  "_comment": "App Store Connect accepted screenshot pixel sizes (portrait). ASC also accepts the landscape transpose of each. Verify against the size ASC shows for your app's slot — it is driven by the attached build.",
+  "iphone-6.9": [1290, 2796],
+  "iphone-6.9-alt": [1320, 2868],
+  "iphone-6.5": [1284, 2778],
+  "iphone-6.5-alt": [1242, 2688],
+  "ipad-13": [2064, 2752],
+  "ipad-12.9": [2048, 2732]
+}

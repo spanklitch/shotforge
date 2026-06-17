@@ -1,0 +1,12 @@
+{
+  "name": "shotforge",
+  "version": "1.0.0",
+  "description": "Generate App Store / IAP screenshots without a Mac: render HTML mocks to device-sized PNGs, and resize device captures to exact App Store Connect dimensions.",
+  "license": "MIT",
+  "scripts": {
+    "example": "node render.js examples/paywall.html paywall.png"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
